@@ -1,4 +1,4 @@
-# Welcome to the c-study wiki!
+# c-study ドキュメント
 
 ウェルカム!!C-study wikiです
 
